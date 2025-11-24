@@ -198,6 +198,10 @@ function Home() {
 
 	return <>
 		<header className="bg-cyan-50! self-stretch items-center flex flex-col relative overflow-hidden">
+			<a className="absolute top-0 right-0 w-30! h-30! m-0! p-0! cursor-pointer"
+				href="https://github.com/canislupaster/psy200dis-unit2-project-memory">
+				<img src="/github-mark.svg" className="h-full w-full" />
+			</a>
 			<div className="flex flex-col max-w-4xl container px-5 animate-fade-in items-start">
 				<h1 className="text-5xl font-black mx-0!">Remembering digits</h1>
 				<p className="mx-0! my-0!">
@@ -276,8 +280,11 @@ function Home() {
 		</p>
 		<p className="mt-0!">
 			By chunking digits, associating each digit with a consonant, and then finding words to match
-			with the consonants, ignoring vowels and whitespace, it's possible to convert numbers into
-			much more memorable phrases.
+			with the consonants modulo vowels and whitespace, it's possible to convert numbers into much
+			more memorable phrases.
+		</p>
+		<p className="mt-0!">
+			This approach combines chunking and mnemonics to describe groups of digits in a single word:
 		</p>
 		<img src="/5.svg" />
 
@@ -314,10 +321,10 @@ function Home() {
 			</a>{" "}
 			is used to find more normal-sounding phrases.{footNote(
 				<>
-					Despite some tuning, it's far from sane. It also results in less memorable phrases (by
+					Despite some tuning, it's far from optimal. It also results in less memorable phrases (by
 					definition, Markov chains are{" "}
-					<i>predictable</i>), but it's nice to see how numbers can be compressed into such
-					predictable text.
+					<i>predictable</i>), but it's nice to see how numbers can be compressed into sometimes
+					unassuming text.
 				</>,
 			)}
 		</p>
@@ -331,7 +338,9 @@ function Home() {
 					</p>
 				)}
 			</div>
-			Made by <a href="https://thomasqm.com">Thomas Marlowe</a>.
+
+			Made by <a href="https://thomasqm.com">Thomas Marlowe</a>. View on{" "}
+			<a href="https://github.com/canislupaster/psy200dis-unit2-project-memory">Github</a>.
 		</footer>
 	</>;
 }
