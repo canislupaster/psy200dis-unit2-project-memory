@@ -1,0 +1,15 @@
+{
+	"version": "0.2.0",
+	"configurations": [
+		{
+			"request": "launch",
+			"name": "preprocess",
+			"type": "node",
+			"program": "${workspaceFolder}/scripts/preprocessData.ts",
+			"cwd": "${workspaceFolder}/scripts",
+			"runtimeExecutable": "tsx",
+			"runtimeArgs": [],
+			"console": "integratedTerminal"
+		}
+	]
+}

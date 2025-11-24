@@ -1,0 +1,38 @@
+{
+  "name": "psy200-memory-app",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "dprint check && tsc --noEmit --project tsconfig.app.json && tsc --noEmit --project tsconfig.node.json && eslint . --max-warnings=0",
+    "preview": "vite preview",
+    "format": "dprint fmt",
+    "prepare": "husky"
+  },
+  "dependencies": {
+    "@tabler/icons-preact": "^3",
+    "disposablestack": "^1",
+    "preact": "^10",
+    "preact-iso": "^2",
+    "react-tiny-popover": "^8",
+    "tailwind-merge": "^3",
+    "tailwindcss": "^4"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9",
+    "@preact/preset-vite": "^2",
+    "@tailwindcss/vite": "^4",
+    "@types/node": "^22",
+    "dprint": "^0.50",
+    "eslint": "^9",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "globals": "^16",
+    "husky": "^9",
+    "typescript": "^5",
+    "typescript-eslint": "^8",
+    "vite": "^7"
+  }
+}
